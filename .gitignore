@@ -1,0 +1,18 @@
+# Environment
+.env
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector database
+storage/chroma_db/
+
+# Testing and formatting
+.pytest_cache/
+.ruff_cache/
+testing_zone/
