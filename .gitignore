@@ -20,3 +20,6 @@ testing_zone/
 
 # Generated vector database
 notebooks/storage/
+
+# Experiments
+notebooks/
