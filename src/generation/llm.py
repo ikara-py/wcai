@@ -9,7 +9,7 @@ def get_llm() -> ChatGoogleGenerativeAI:
     llm = ChatGoogleGenerativeAI(
         model = MODEL_NAME,
         google_api_key = settings.GOOGLE_API_KEY,
-        temperature = 0
+        # temperature = 0
     )
     
     return llm
