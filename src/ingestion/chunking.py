@@ -2,6 +2,21 @@ import re
 from transformers import AutoTokenizer
 from langchain_core.documents import Document
 
+'''
+For this project, we selected BAAI/bge-small-en-v1.5, a lightweight, English-language 
+sentence embedding model developed by BAAI (Beijing Academy of Artificial Intelligence).
+
+- Semantic retrieval: The model captures semantic relationships between sentences and passages, 
+  helping retrieve relevant regulations even when the user's wording differs from the original document.
+- Suitable for English documents: The FIFA World Cup 2026 regulations used in this project are written in English.
+- Lightweight and efficient: Its relatively small size makes it suitable for local execution.
+- 384-dimensional embeddings: It provides a compact vector representation, helping keep vector storage and similarity searches efficient.
+- Compatibility with ChromaDB: Its output can be stored in ChromaDB and compared using cosine similarity.
+- Model: BAAI/bge-small-en-v1.5
+- Embedding dimension: 384
+- Maximum sequence length: 512 tokens
+'''
+
 
 TOKENIZER_NAME = "BAAI/bge-small-en-v1.5"
 
