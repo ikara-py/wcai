@@ -1,7 +1,7 @@
 import re
 from transformers import AutoTokenizer
 from langchain_core.documents import Document
-
+from src.config.settings import get_settings
 '''
 For this project, we selected BAAI/bge-small-en-v1.5, a lightweight, English-language 
 sentence embedding model developed by BAAI (Beijing Academy of Artificial Intelligence).
@@ -18,12 +18,10 @@ sentence embedding model developed by BAAI (Beijing Academy of Artificial Intell
 '''
 
 
-TOKENIZER_NAME = "BAAI/bge-small-en-v1.5"
+tokenizer = AutoTokenizer.from_pretrained(get_settings().TOKENIZER_NAME)
 
-tokenizer = AutoTokenizer.from_pretrained(TOKENIZER_NAME)
-
-CHUNK_SIZE = 350
-CHUNK_OVERLAP = 50
+CHUNK_SIZE = get_settings().CHUNK_SIZE
+CHUNK_OVERLAP = get_settings().CHUNK_OVERLAP
 
 
 def extract_article_title(text: str) -> str:
