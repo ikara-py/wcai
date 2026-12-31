@@ -28,17 +28,6 @@ def build_context(documents) -> str:
     return '\n\n'.join(context_parts)
 
 
-# def ask_question(question:str) -> str:
-#     documents = retrieve_documents(question)
-    
-#     if not documents:
-#         return "I couldn't find relevant information in the FIFA regulations."
-    
-#     context = build_context(documents)
-    
-#     answer = generate_answer(context, question)
-    
-#     return answer
 
 
 def ask_question(question: str) -> dict:

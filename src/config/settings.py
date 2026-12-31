@@ -15,6 +15,18 @@ class Settings(BaseSettings):
     # PDF_PATH: str = "../data/raw/FWC26_regulations_EN.pdf"
     CHROMA_DB_PATH: str = "storage/chroma_db"
     
+    TOKENIZER_NAME = "BAAI/bge-small-en-v1.5"
+    CHUNK_SIZE = 350
+    CHUNK_OVERLAP = 50
+
+    MODEL_NAME = "gemini-3.5-flash-lite"
+    COLLECTION_NAME = "worldcup_regulations"
+    
+    TOP_K = 4
+    RELEVANCE_THRESHOLD = 0.73
+    SEARCH_TYPE = 'similarity_score_threshold'
+    
+    EMBEDDING_MODEL_NAME = "BAAI/bge-small-en-v1.5"
 
 @lru_cache
 def get_settings() -> Settings:
